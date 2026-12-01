@@ -1,0 +1,116 @@
+* {
+    background-color: lightgoldenrodyellow;
+}
+.body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "header header"
+    "nav nav"
+    "main aside"
+    "main aside"
+    "footer footer";
+    gap: 2rem;
+}
+.top {
+    background-color: #3570dd;
+    padding: 2rem;               
+    border: 2px solid goldenrod; 
+    margin-top: 1rem;       
+    margin-bottom: 1rem;
+}
+.nav {
+    border: 4px double goldenrod;
+    margin-top: 1rem;       
+    margin-bottom: 1rem;
+    margin-left: 5px;        
+    margin-right: 5px;  
+    padding: 2rem;   
+    background-color: white;
+    align-items: center;
+}
+nav ul {
+    list-style: none;        
+    display: flex;          
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;  
+    gap: 2rem;      
+    background-color: transparent;         
+}
+nav ul li {
+    font-size: 1rem;
+    background-color: yellow;
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+    margin: auto;
+    flex-wrap: wrap;
+    justify-content: center; 
+}
+nav a {
+  color: #3570dd;
+  text-decoration:none;  
+  background-color: transparent;
+}
+a:hover {
+  color: yellow;
+  background-color: #3570dd;
+}
+
+.mini {
+    /*imagenes muy pequeñas*/
+}
+
+#description {
+    grid-area: main aside-up;
+    background-color: #f1f1f1;
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+}
+#artistas {
+    grid-area: main aside-up;
+    background-color: #aaaaaa;
+    padding: 10px;
+    text-align: center;
+}
+#servicios {
+    grid-area: main aside-down;
+}
+#extras {
+    grid-area: asidemain aside-down;
+}
+
+p {
+    font-size: 20px;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+h1{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #3570dd;
+    background-color: yellow;
+    text-align: center;
+}
+h2, h3, h4 {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #3570dd;
+    background-color: gold;
+}
+            
+table, th, td {
+    border: 1px solid rgb(42, 134, 240);
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 20px;
+}
+button {
+    color: yellow;
+    background-color: blue;
+}
+li, legend {
+    font-size: 20px;
+}
+        
+/*En el css centrar elementos, poner negrita a los caption de tablas-->*/
