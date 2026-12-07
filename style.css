@@ -283,10 +283,36 @@ table th {
     background-color: yellow;
     color: darkblue;
 }
+table .concierto {
+    background-color: darkblue;
+    color: white;
+}
+table .sabado {
+    background-color: rgb(255, 255, 178);
+    color: blue;
+}
+table .viernes_domingo {
+    background-color: #0849c2;
+    color: gold;
+}
+table .finde {
+    background-color: rgb(255, 255, 233);
+    color: #3570dd;
+}
 /*Cómo cambia si se interactúa con la tabla*/
-table td:hover {
+table .finde:hover {
+    background-color: #3570dd;
+    color: rgb(255, 255, 233);
+    transform: scale(1.1);
+} 
+table .viernes_domingo:hover {
+    background-color: gold;
+    color: #0849c2;
+    transform: scale(1.1);
+} 
+table .sabado:hover {
     background-color: blue;
-    color: #fff;
+    color: rgb(255, 255, 178);
     transform: scale(1.1);
 } 
 table .concierto:hover {
