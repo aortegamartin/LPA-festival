@@ -3,25 +3,32 @@
     font-family: 'Times New Roman', Times, serif;
 }
 p {
-    font-size: 25px;
-    padding: 2rem;
+    font-size: 20px;
+    padding: 1rem;
 }
 h1{
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    font-size: 5rem;
+    font-size: 4rem;
     color: #3570dd;
     background-color: yellow;
     text-align: center;
     margin: 4rem;
-    padding: 2rem;
+    padding: 1rem;
     align-items: center;
 }
-h2, h3, h4 {
+h2 {
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
     color: #3570dd;
     background-color: gold;
-    font-size: 3rem;
+    font-size: 35px;
 }
+h3 {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #3570dd;
+    background-color: gold;
+    font-size: 30px;
+}
+
 .body {
     display: grid;
     grid-template-columns: 3fr 1fr;
@@ -44,7 +51,7 @@ h2, h3, h4 {
     margin: 1rem;
     display: flex;
     flex-wrap: wrap;
-    gap: 3rem;
+    gap: 2rem;
     text-align: center;
     justify-content: center;
     align-self: center;
@@ -53,7 +60,7 @@ h2, h3, h4 {
     align-items: center;
     justify-content: flex-start;
     width: 7%;
-    height: 5%;
+    height: auto;
 }
 .nav {
     grid-area: nav;
@@ -67,7 +74,8 @@ h2, h3, h4 {
 }
 .nav ul {
     list-style: none;        
-    display: flex;          
+    display: flex;   
+    flex-wrap: wrap;       
     flex: 1;
     flex-direction: row;
     justify-content: center;  
@@ -84,6 +92,7 @@ h2, h3, h4 {
     flex-wrap: wrap;
     justify-content: center; 
     font-weight: bold;
+    box-shadow: 5px 5px 1px #ccc;
 }
 .nav a {
   color: white;
@@ -94,31 +103,50 @@ h2, h3, h4 {
   color: #3570dd;
   background-color: yellow;
 }
+
 .main {
     grid-area: main;
     margin: 1rem;
     padding: 1rem;
+    background-color: #9ab5e6;
+    border-radius: 0.5rem;   
 }
-#descripcion p{
-    background-color: rgba(179, 223, 250, 0.534);
+
+#descripcion {
+    background-color: #ccecff;
+    margin: 2rem;
+    padding: 1rem;
+    border-radius: 0.5rem;
 }
-#descripcion a, em {
-    background-color: rgba(179, 223, 250, 0.534);
+#descripcion p, #descripcion em, #descripcion a {
+    background-color: #ccecff;
     text-decoration: none;
 }
 #descripcion a:hover {
     color: #3570dd;
     background-color: yellow;
 }
+
 #artistas {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 12px;
+    gap: 15px;
     align-items: start;
+    background-color: #ccecff;
+    margin: 2rem;
+    border-radius: 0.5rem;
+    text-align: center;
+}
+
+#artistas header, #artistas header p{
+    background-color: white;
+    text-align: center;
+    border-radius: 0.5rem;
+    margin: 2rem;
 }
 .galeria {
-    margin: 0;
-    padding: 2px;
+    margin: 1rem;
+    padding: 0.5rem;
     border: 2px solid #3570dd;
     border-radius: 5px;
     transition: transform 0.3s, border-color 0.3s;
@@ -127,7 +155,12 @@ h2, h3, h4 {
 .galeria:hover {
     border: 1px solid #777;
     transform: scale(1.08);
-    background-color: #769de6;
+    background-color: #f6ff7a;
+}
+.galeria:hover h3 {
+    background-color: #3570dd;
+    color: gold;
+    text-align: center;
 }
 .galeria img {
     width: 100%;
@@ -136,62 +169,69 @@ h2, h3, h4 {
     border-radius: 5px;
 }
 .artista_descrp {
-    text-align: center;
     padding: 6px 0;
     background-color: transparent;
+    font-size: 18px;
 }
 .aside {
     grid-area: aside;
     padding: 1rem;
     margin: 1rem;
     display: flex;
+    flex-wrap: wrap;
     gap: 2rem;
     flex-direction: column;
-    background-color: #3570dd;
+    background-color: #1c55be;
     border-radius: 0.5rem;
 }
-.aside h2, h3 {
+.aside h2, .aside h3 {
     font-size: 2rem;
     text-align: center;
 }
+
 #servicios, #recomendaciones, #normas {
     background-color: white;
     border-radius: 1rem;
-    margin: 20px;
+    margin: 2rem;
+    padding: 1rem;
+    font-size: 20px;
 }
-#servicios ul, li, {
+#servicios ul, #servicios li, #normas ul, #normas li, #recomendaciones ol, #recomendaciones li, #recomendaciones a {
     background-color: transparent;
-}
-#normas ul, li {
-    background-color: transparent;
-}
-#recomendaciones ol li a {
-    background-color: transparent;
+    font-size: 20px;
     text-decoration: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding:7px;
 }
 #recomendaciones a:hover {
-    color: #3570dd;
+    color: blue;
+    background-color: yellow;
+    padding: 2px;
 }
-.footer {
-    grid-area: footer;
-}
+
 #programa {
     display: flex;
+    flex-wrap: wrap;
     flex-direction: column;
-    gap: 0.5rem;
-    background-color: #9ab5e6;
+    gap: 1rem;
+    background-color: #ccecff;
     padding: 1rem;
+    border-radius: 0.5rem;
+    margin: 2rem;
 }
 table {
     border: 2px solid rgb(42, 134, 240);
     border-collapse: collapse;
-    border-radius: 0.5rem;
     text-align: center;
-    font-size: 20px;
+    font-size: 18px;
 }
+
 table td {
-    padding: 20px;
-    width: 50px;
+    padding: 8px;
+    width: 2rem;
     transition: background-color 0.3s, transform 0.3s;
     border: 2px solid rgb(42, 134, 240);
 }
@@ -199,11 +239,12 @@ table td:hover {
     background-color: blue;
     color: #fff;
     transform: scale(1.1);
-}
+}   
 caption {
     text-align: center;
     padding: 1rem;
     font-weight: bold;
+    font-size: 20px;
     color: yellow;
     background-color: #3570dd;
 }
@@ -215,62 +256,132 @@ table th {
     background-color: yellow;
     color: darkblue;
 }
+
+#inscripcion {
+    background-color: #ccecff;
+    margin: 2rem;
+    padding: 1rem;
+}
 form {
-  width: 500px;
+  width: 800px;
   max-width: 100%;
-  margin: 2rem auto;
-  padding: 2rem;
-  background-color: #3570dd;
-  border: 2px solid white;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: white;
+  border: 5px solid goldenrod;
   border-radius: 0.5rem;
 }
 form fieldset {
-    background-color: goldenrod;
-    border: 4px solid white;
+    background-color: gold;
+    border: 4px solid #3570dd;
     border-radius: 0.5rem;
-    padding: 2rem;
+    padding: 1rem;
+    margin: 1rem;
 }
 form legend {
-    background-color: white;
-    color: blue;
+    background-color: #3570dd;
+    color: gold;
     font-weight: bold;
+    font-size: 20px;
 }
 form label {
   display: block;
-  margin:10px;
+  padding: 10px;
   font-size: 20px;
-  background-color: #769de6;
-  color: white;
+  color: blue;
+  background-color: transparent;
 }
-form input[type="text"], form input[type="email"], form input[type="tel"], form select, form textarea {
+form input[type="text"], form input[type="email"], form input[type="tel"], form select, form input[type="textarea"], form input [type="checkbox"]{
   width: 100%;
-  padding: 8px;
-  border: 1px solid #3570dd;
+  padding: 5px;
+  border: 2px solid #3570dd;
   border-radius: 5px;
+  font-size: 18px;
+  color: #3570dd;
 }
-form input[type="radio"], form input[type="checkbox"] {
-    display: inline-block;
-    margin-right: 15px;
+.radio {
+    display:inline-flex; /*que los checkbox y radio estén una opción al lado de la otra*/                      
+    gap: 10px; 
+    background-color: transparent;
 }
+.servicio_taquilla, .servicio_movilidad {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: gold;
+}
+
 form input:focus, form textarea:focus, form select:focus {
-  outline: 2px solid white;
+  outline: 3px solid white;
 }
 form button {
     color: yellow;
     background-color: blue;
-    margin-top: 15px;
+    margin-top: 10px;
+    margin-right: 1rem;
     padding: 10px 20px;
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    transition: transform 0.2s, background-color 0.2s;
-    font-size: 16px;
+    font-size: 18px;
+    box-shadow: 5px 5px 1px #ccc;
 }
-li, legend {
-    font-size: 20px;
+form button:hover {
+    background-color: yellow;
+    color: blue;
+    transform: rotate(-5deg) scale(1.1);
 }
-.mini {
+
+#detalle {
+    width: 800px;
+    max-width: 100%;
+    margin: 5px auto;
+    padding: 5px;
+    background-color: white;
+    border: 2px solid gold;
+}
+#detalle summary {
     background-color: transparent;
+    font-style: italic;
+}
+#detalle p {
+    background-color: transparent;
+    margin: 0;
+    padding: 5px;
+}
+
+.footer {
+    grid-area: footer;
+    padding: 1rem;
+    margin: 1rem;
+}
+.patrocinadores {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 20rem;
+    padding: 1rem;             
+    justify-content: center;
+    background-color: #3570dd;
+    border: 4px solid goldenrod; 
+    border-radius: 0.5rem;
+}
+.patrocinadores img {
+    align-items: center;
+    height: 10rem;
+    width: auto;
+    background-color: transparent;
+    margin: -0.5rem;
 }    
-/*En el css centrar elementos, poner negrita a los caption de tablas-->*/
+.bottom_link a {
+    margin: 1rem;  
+    padding: 1rem;  
+    text-decoration: none;
+    border: 4px solid goldenrod; 
+    border-radius: 0.5rem;
+    font-size: 18px;
+    box-shadow: 5px 5px 1px #ccc;
+    background-color: #1c55be;
+    color: white;
+}
+
 /*Añadir media, diseño responsive*/

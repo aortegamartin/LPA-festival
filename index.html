@@ -194,19 +194,22 @@
                     </select><br>
 
                     <br><legend>Servicios deseados</legend>
-                    <label for="servicio_taquilla">Taquillas</label> 
-                    <input type="checkbox" id="servicio_taquilla" name="servicio[]" value="taquilla"/> <br>
-                    
-                    <label for="servicio_movilidad">Zona para personas con movilidad reducida</label> 
-                    <input type="checkbox" id="servicio_movilidad" name="servicio[]" value="movilidad"/> <br>
-
+                        <div class="servicio_taquilla">
+                            <label for="servicio_taquilla">Taquillas</label> 
+                            <input type="checkbox" id="servicio_taquilla" name="servicio[]" value="taquilla"/>
+                        </div>
+                        <div class="servicio_movilidad">
+                            <label for="servicio_movilidad">Zona para personas con movilidad reducida</label> 
+                            <input type="checkbox" id="servicio_movilidad" name="servicio[]" value="movilidad"/> <br>
+                        </div>
 
                     <br><legend>Horario preferido</legend>
-                    <label for="horario_morning">Mañana</label>
-                    <input type="radio" id="horario_morning" name="horario" value="morning"/><br>
-                    <label for="horario_tarde">Tarde</label>
-                    <input type="radio" id="horario_tarde" name="horario" value="tarde"/><br>
-                              
+                    <div class="radio">
+                        <label for="horario_morning">Mañana</label>
+                        <input type="radio" id="horario_morning" name="horario" value="morning"/>
+                        <label for="horario_tarde">Tarde</label>
+                        <input type="radio" id="horario_tarde" name="horario" value="tarde"/><br>
+                    </div>          
                     <br><label for="comentario">Comentarios</label>
                     <input type="textarea" id="comentario" name="comentario"><br>
                 </fieldset>
@@ -214,10 +217,10 @@
                 <button type="submit" id="btn-enviar" name="accion" value="enviar" title="Enviar los datos del formulario">Enviar</button>
                 <button type="reset" id="btn-limpiar" name="accion" value="limpiar" title="Limpiar todos los campos del formulario">Limpiar</button>
             </form>
-            <details>
-                <summary style="font-style: italic;">Sobre nuestra política de privacidad</summary>
-                <p style="font-size: 14px;">Con estos medios, trataremos su información personal para registrarle en una actividad o entablar un diálogo con usted, por ejemplo, responder preguntas sobre nuestros servicios. Solo tratamos la información que nos proporciona en relación con nuestra comunicación.</p>
-                <p style="font-size: 14px;">Los datos personales proporcionados se conservarán durante el tiempo necesario para cumplir con la finalidad para la que se recaban y para determinar las posibles responsabilidades que se pudieran derivar de la finalidad.</p>
+            <details id="detalle">
+                <summary>Sobre nuestra política de privacidad</summary>
+                <p>Con estos medios, trataremos su información personal para registrarle en una actividad o entablar un diálogo con usted, por ejemplo, responder preguntas sobre nuestros servicios. Solo tratamos la información que nos proporciona en relación con nuestra comunicación.</p>
+                <p>Los datos personales proporcionados se conservarán durante el tiempo necesario para cumplir con la finalidad para la que se recaban y para determinar las posibles responsabilidades que se pudieran derivar de la finalidad.</p>
             </details>
             <hr>
         </article>
@@ -233,18 +236,17 @@
                 <li>Zona reservada para personas con movilidad reducida</li>
             </ul>
         </section>
-        <section id="extras">
-            <div class="recomendaciones">
+        <section id="recomendaciones">
             <h2>Nuestras recomendaciones para asistir al festival</h2>
             <ol>
-                <li>Llevar ropa y calzado cómodo y adecuado al <a href="https://www.accuweather.com/es/es/las-palmas-de-gran-canaria/303032/november-weather/303032" target="_blank" title="Clic aquí para saber el tiempo">tiempo</a>.</li>
+                <li>Llevar ropa y calzado cómodo y adecuado al <a href="https://www.accuweather.com/es/es/las-palmas-de-gran-canaria/303032/november-weather/303032" target="_blank" title="Clic aquí para saber el tiempo">tiempo.</a></li>
                 <li>Llevar agua abundante.</li>
                 <li>Llevar tapones para los conciertos.</li>
                 <li>Comprobar la ruta para llegar y volver con tiempo de antelación.</li>
                 <li>Designar un punto de encuentro en caso de separación con el resto del grupo.</li>
             </ol>
-            </div>
-            <div class="normas">
+        </section>
+        <section id="normas">
             <h2>Normas de participación</h2>
             <ul>
                 <li>Está prohibido llevar armas, objetos punzantes o utensilios que se estimen como peligrosos.</li>
@@ -263,12 +265,16 @@
 
     <footer class="footer">
         <h3>Gracias a nuestros patrocinadores</h3> <!--Lo cambié de lugar al footer por el grid-->
-            <a href="https://refrescosclipper.es/" title="Clipper" target="_blank"><img src="clipper.jpg" alt="Logo de Clipper" style="width: 5%;" class="mini"></a>
-            <a href="https://cabildo.grancanaria.com/" title="Cabildo de Gran Canaria" target="_blank"><img src="cabildo.png" alt="Logo del Cabildo de Gran Canaria" style="width: 5%;" class="mini"></a> 
-            <a href="https://www.laspalmasgc.es/es/" title="Ayuntamiento de Las Palmas" target="_blank"><img src="Ayuntamiento-LPGC.png" alt="Logo del ayuntamiento de Las Palmas" style="width: 5%;" class="mini"></a>
-        <p style="font-size: 14px;">© 2026 En-clave LPA. Todos los derechos reservados.</p>
+        <div class="patrocinadores">
+            <a href="https://refrescosclipper.es/" title="Clipper" target="_blank"><img src="clipper.jpg" alt="Logo de Clipper"></a>
+            <a href="https://cabildo.grancanaria.com/" title="Cabildo de Gran Canaria" target="_blank"><img src="cabildo.png" alt="Logo del Cabildo de Gran Canaria"></a> 
+            <a href="https://www.laspalmasgc.es/es/" title="Ayuntamiento de Las Palmas" target="_blank"><img src="Ayuntamiento-LPGC.png" alt="Logo del ayuntamiento de Las Palmas"></a>
+        </div>
+        <p>© 2026 En-clave LPA. Todos los derechos reservados.</p>
+        <div class="bottom_link">
         <a href="https://www.instagram.com/lpajuventud/" target="_blank" title="LPA Juventud">Nuestro Instagram</a>
         <a href="#top">Volver arriba</a>
+        </div>
     </footer>
   </div>
 </body>
