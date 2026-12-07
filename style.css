@@ -194,51 +194,6 @@ h3 {
     background-color: transparent;
     font-size: 18px;
 }
-/*Todos los asides, que van a la derecha en tamaño más pequeño*/
-.aside {
-    grid-area: aside;
-    padding: 1rem;
-    margin: 1rem;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 2rem;
-    flex-direction: column;
-    background-color: #1c55be;
-    border-radius: 0.5rem;
-}
-@media (max-width: 480px) {
-  .header {
-    flex-direction: column;
-}
-}
-.aside h2, .aside h3 {
-    font-size: 2rem;
-    text-align: center;
-}
-#servicios, #recomendaciones, #normas {
-    background-color: white;
-    border-radius: 1rem;
-    margin: 2rem;
-    padding: 1rem;
-    font-size: 20px;
-}
-/*Cada punto de los apartados del aside*/
-#servicios ul, #servicios li, #normas ul, #normas li, #recomendaciones ol, #recomendaciones li, #recomendaciones a {
-    background-color: transparent;
-    font-size: 20px;
-    text-decoration: none;
-    margin-top: 5px;
-    margin-bottom: 5px;
-    margin-left: 15px;
-    margin-right: 15px;
-    padding:7px;
-    text-align: justify;
-}
-#recomendaciones a:hover {
-    color: blue;
-    background-color: yellow;
-    padding: 2px;
-}
 /*Tercera parte del main, las tablas*/
 #programa {
     display: flex;
@@ -418,6 +373,51 @@ form button:hover {
     background-color: transparent;
     margin: 0;
     padding: 5px;
+}
+/*Todos los asides, que van a la derecha en tamaño más pequeño*/
+.aside {
+    grid-area: aside;
+    padding: 1rem;
+    margin: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    flex-direction: column;
+    background-color: #1c55be;
+    border-radius: 0.5rem;
+}
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+}
+}
+.aside h2, .aside h3 {
+    font-size: 2rem;
+    text-align: center;
+}
+#servicios, #recomendaciones, #normas {
+    background-color: white;
+    border-radius: 1rem;
+    margin: 2rem;
+    padding: 1rem;
+    font-size: 20px;
+}
+/*Cada punto de los apartados del aside*/
+#servicios ul, #servicios li, #normas ul, #normas li, #recomendaciones ol, #recomendaciones li, #recomendaciones a {
+    background-color: transparent;
+    font-size: 20px;
+    text-decoration: none;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    margin-left: 15px;
+    margin-right: 15px;
+    padding:7px;
+    text-align: justify;
+}
+#recomendaciones a:hover {
+    color: blue;
+    background-color: yellow;
+    padding: 2px;
 }
 /*El footer, abajo del todo con los patrocinadores, imágenes, copyright y enlaces*/
 .footer {
